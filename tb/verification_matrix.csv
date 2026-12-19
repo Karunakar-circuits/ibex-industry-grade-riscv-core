@@ -1,0 +1,10 @@
+Feature,Scenario,Stimulus,Expected observation,Evidence,Status
+Reset,Power-on reset,Assert then release reset,Core enters documented reset state,Simulation log,Not run
+ALU,ADD/SUB and immediate ops,Directed instruction sequence,Architectural result matches expected,Regression log,Not run
+Branch,Taken and not-taken,Compare equal and unequal operands,PC follows correct path,Trace/waveform,Not run
+Load/store,Byte/halfword/word access,Exercise signed and unsigned loads,Correct data and byte enables,Regression log,Not run
+CSR,Read/write/set/clear,Legal CSR instruction sequence,CSR state follows spec,Regression log,Not run
+Exception,Illegal instruction,Inject unsupported encoding,Trap behavior matches spec,Trace/log,Not run
+Interrupt,Pending interrupt,Assert configured interrupt,Trap/return behavior matches spec,Trace/log,Not run
+Backpressure,Delayed memory response,Insert wait states,No lost/duplicated transaction,Waveform/assertions,Not run
+Debug,Request halt/resume,Use configured debug interface,Debug state transition matches spec,Regression log,Not run
